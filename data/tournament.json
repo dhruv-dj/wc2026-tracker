@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T23:54:13.029379+00:00",
+  "last_updated": "2026-12-07T06:10:47.776040+00:00",
   "tournament_stage": "Round of 32",
   "groups_complete": true,
   "r32_actual": [],
@@ -60,9 +60,9 @@
       "form": [],
       "eliminated": false,
       "win_probability": 14.3,
-      "final_probability": 22.9,
-      "semis_probability": 34.2,
-      "quarters_probability": 49.6
+      "final_probability": 22.6,
+      "semis_probability": 33.5,
+      "quarters_probability": 49.2
     },
     "Portugal": {
       "flag": "\ud83c\uddf5\ud83c\uddf9",
@@ -81,10 +81,10 @@
       "position": 2,
       "form": [],
       "eliminated": false,
-      "win_probability": 4.7,
-      "final_probability": 9.8,
-      "semis_probability": 19.0,
-      "quarters_probability": 35.5
+      "win_probability": 5.1,
+      "final_probability": 9.7,
+      "semis_probability": 19.3,
+      "quarters_probability": 34.9
     },
     "Spain": {
       "flag": "\ud83c\uddea\ud83c\uddf8",
@@ -103,10 +103,10 @@
       "position": 1,
       "form": [],
       "eliminated": false,
-      "win_probability": 8.7,
-      "final_probability": 15.0,
-      "semis_probability": 25.0,
-      "quarters_probability": 41.4
+      "win_probability": 7.6,
+      "final_probability": 14.4,
+      "semis_probability": 25.3,
+      "quarters_probability": 41.7
     },
     "Argentina": {
       "flag": "\ud83c\udde6\ud83c\uddf7",
@@ -125,9 +125,9 @@
       "position": 1,
       "form": [],
       "eliminated": false,
-      "win_probability": 17.6,
-      "final_probability": 25.9,
-      "semis_probability": 37.4,
+      "win_probability": 17.5,
+      "final_probability": 25.6,
+      "semis_probability": 37.1,
       "quarters_probability": 52.9
     }
   },
